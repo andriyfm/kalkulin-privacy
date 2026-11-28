@@ -115,7 +115,7 @@
   <header>
     <span class="badge">Kebijakan Privasi</span>
     <h1>Kalkulin</h1>
-    <div class="updated">Terakhir diperbarui: <span class="fill">17 Juli 2026</span></div>
+    <div class="updated">Terakhir diperbarui: <span class="fill">28 November 2026</span></div>
   </header>
 
   <p>Kebijakan Privasi ini menjelaskan bagaimana aplikasi <strong>Kalkulin</strong> ("Aplikasi", "kami") memperlakukan data Anda saat menggunakan layanan kami. Dengan menggunakan Kalkulin, Anda menyetujui praktik yang dijelaskan di bawah ini.</p>
@@ -127,9 +127,10 @@
   <ul>
     <li>Kalkulin <strong>tidak mewajibkan pembuatan akun atau login</strong>.</li>
     <li>Semua data perhitungan pinjaman Anda <strong>disimpan secara lokal di perangkat Anda</strong>, bukan di server kami — karena Kalkulin tidak memiliki server backend.</li>
-    <li>Kami menampilkan iklan melalui <strong>Google AdMob</strong>, yang dapat mengumpulkan data terbatas untuk keperluan personalisasi iklan (lihat bagian 3).</li>
+    <li>Kami menggunakan <strong>Firebase Analytics</strong> untuk memahami penggunaan aplikasi (lihat bagian 2.2).</li>
+    <li>Kami menampilkan iklan melalui <strong>Google AdMob</strong>, yang dapat mengumpulkan data terbatas untuk keperluan personalisasi iklan (lihat bagian 2.2 dan 3).</li>
     <li>Kami menawarkan pembelian dalam aplikasi satu kali melalui <strong>Google Play Billing</strong>.</li>
-    <li>Kami tidak pernah menjual data pribadi Anda kepada pihak ketiga.</li>
+    <li>Kami <strong>tidak menjual</strong> data pribadi Anda kepada pihak ketiga.</li>
   </ul>
 
   <h2>2. Informasi yang Kami Kumpulkan</h2>
@@ -143,17 +144,29 @@
   <p>Data ini <strong>tidak pernah dikirim, disinkronkan, atau disimpan di server milik kami</strong>, karena Kalkulin tidak menggunakan backend/server pihak kami sendiri. Jika Anda menghapus aplikasi, data ini akan ikut terhapus secara permanen dari perangkat Anda.</p>
 
   <h3>2.2 Data yang Dikumpulkan oleh Pihak Ketiga (Google)</h3>
-  <p><strong>a. Google AdMob (Iklan)</strong><br>
+
+  <p><strong>a. Firebase Analytics</strong><br>
+  Kami menggunakan Firebase Analytics untuk menganalisis penggunaan Aplikasi. Firebase Analytics dapat mengumpulkan informasi seperti:</p>
+  <ul>
+    <li>ID instance aplikasi (App Instance ID)</li>
+    <li>Event penggunaan (misalnya pembukaan aplikasi dan interaksi fitur)</li>
+    <li>Informasi perangkat (model, sistem operasi, bahasa)</li>
+    <li>Perkiraan lokasi berdasarkan alamat IP (bukan lokasi GPS/presisi)</li>
+  </ul>
+  <p>Data ini dikelola oleh Google sesuai dengan <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Kebijakan Privasi Google</a> dan <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Kebijakan Privasi Firebase</a>.</p>
+
+  <p><strong>b. Google AdMob (Iklan)</strong><br>
   Kami menggunakan Google AdMob untuk menampilkan iklan (banner dan interstitial) di dalam Aplikasi. AdMob dapat mengumpulkan informasi seperti:</p>
   <ul>
     <li>Pengenal iklan (Advertising ID)</li>
-    <li>Data perangkat (model, sistem operasi, bahasa)</li>
+    <li>Informasi perangkat (model, sistem operasi, bahasa)</li>
     <li>Perkiraan lokasi umum (berdasarkan IP, bukan lokasi presisi)</li>
     <li>Data interaksi dengan iklan (klik, tayangan)</li>
   </ul>
-  <p>Data ini dikelola oleh Google sesuai dengan <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Kebijakan Privasi Google</a> dan <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">Kebijakan Privasi Mitra Google AdMob</a>. Anda dapat menyesuaikan preferensi iklan yang dipersonalisasi melalui pengaturan perangkat Anda (Settings &gt; Google &gt; Ads).</p>
+  <p>Data ini dikelola oleh Google sesuai dengan <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Kebijakan Privasi Google</a> dan <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">Kebijakan Privasi Mitra Google AdMob</a>.</p>
+  <p>Untuk menonaktifkan atau membatasi personalisasi iklan, buka <strong>Setelan Android &gt; Google &gt; Iklan</strong>, lalu nonaktifkan iklan yang dipersonalisasi dan/atau reset/hapus Advertising ID Anda.</p>
 
-  <p><strong>b. Google Play Billing (Pembelian dalam Aplikasi)</strong><br>
+  <p><strong>c. Google Play Billing (Pembelian dalam Aplikasi)</strong><br>
   Jika Anda melakukan pembelian "Kalkulin Pro" (sekali beli, menghilangkan iklan), transaksi diproses sepenuhnya oleh <strong>Google Play Billing</strong>. Kami tidak menerima atau menyimpan informasi kartu kredit/debit atau metode pembayaran Anda. Kami hanya menerima konfirmasi status pembelian dari Google untuk membuka fitur Pro di perangkat Anda.</p>
 
   <h3>2.3 Data yang TIDAK Kami Kumpulkan</h3>
@@ -172,18 +185,24 @@
   <h2>3. Bagaimana Kami Menggunakan Informasi</h2>
   <p>Informasi terbatas yang dikumpulkan pihak ketiga (lihat bagian 2.2) digunakan untuk:</p>
   <ul>
+    <li>Menganalisis penggunaan Aplikasi melalui Firebase Analytics (misalnya fitur yang sering dipakai) agar kami dapat memperbaiki pengalaman pengguna</li>
     <li>Menampilkan iklan yang relevan melalui AdMob</li>
     <li>Memproses pembelian dalam aplikasi melalui Google Play Billing</li>
     <li>Memenuhi kewajiban hukum dan kebijakan Google Play</li>
   </ul>
-  <p>Kami tidak menggunakan data apa pun untuk tujuan lain di luar yang disebutkan di atas.</p>
+  <p>Kami tidak menggunakan data apa pun untuk tujuan lain di luar yang disebutkan di atas. Kami <strong>tidak menjual</strong> data pribadi Anda.</p>
 
   <h2>4. Berbagi Data dengan Pihak Ketiga</h2>
   <p>Kami hanya berbagi data dengan penyedia layanan berikut, sejauh yang diperlukan untuk menjalankan fitur Aplikasi:</p>
   <table>
-    <tr><th>Pihak Ketiga</th><th>Tujuan</th><th>Kebijakan Privasi</th></tr>
-    <tr><td>Google AdMob</td><td>Menampilkan iklan</td><td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></td></tr>
-    <tr><td>Google Play Billing</td><td>Memproses pembelian dalam aplikasi</td><td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></td></tr>
+    <thead>
+      <tr><th>Pihak Ketiga</th><th>Tujuan</th><th>Kebijakan Privasi</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Firebase Analytics</td><td>Analitik penggunaan aplikasi</td><td><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a></td></tr>
+      <tr><td>Google AdMob</td><td>Menampilkan iklan</td><td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></td></tr>
+      <tr><td>Google Play Billing</td><td>Memproses pembelian dalam aplikasi</td><td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></td></tr>
+    </tbody>
   </table>
   <p>Kami <strong>tidak menjual, menyewakan, atau memperdagangkan</strong> data pribadi Anda kepada pihak ketiga mana pun.</p>
 
@@ -198,7 +217,7 @@
   <ul>
     <li><strong>Hapus riwayat perhitungan</strong>: melalui menu pengaturan di dalam Aplikasi, atau</li>
     <li><strong>Hapus seluruh data lokal</strong>: dengan meng-uninstall Aplikasi</li>
-    <li><strong>Kelola preferensi iklan</strong>: melalui pengaturan iklan di perangkat Android Anda</li>
+    <li><strong>Kelola / nonaktifkan personalisasi iklan</strong>: Setelan Android &gt; Google &gt; Iklan — nonaktifkan iklan yang dipersonalisasi dan/atau reset/hapus Advertising ID</li>
     <li><strong>Kelola/batalkan pembelian</strong>: melalui Google Play Store &gt; Menu &gt; Pembayaran &amp; Langganan</li>
   </ul>
 
